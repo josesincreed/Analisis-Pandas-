@@ -63,4 +63,4 @@ Este proyecto realiza un análisis de ventas utilizando datos obtenidos desde un
 ## Notas
 - El entorno virtual y los archivos generados (.png, .html) están excluidos del control de versiones por el archivo `.gitignore`.
 - Asegúrate de tener acceso a la API REST configurada en el script (`ejm.py`).
-- Si tienes dudas, contacta al autor.
+- Si tienes dudas, contacta al autor. gracias
